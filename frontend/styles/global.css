@@ -1,0 +1,5 @@
+* { box-sizing: border-box; font-family: Inter, Roboto, sans-serif; }
+body { margin: 0; background: #f3f4f6; color: #111827; }
+input, textarea, button { padding: 8px; border-radius: 4px; border: 1px solid #ddd; }
+button { cursor: pointer; background: #0366d6; color: white; border: none; padding: 10px 12px; }
+nav a { margin-right: 8px; }
